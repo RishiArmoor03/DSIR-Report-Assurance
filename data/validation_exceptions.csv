@@ -1,0 +1,9 @@
+college,reporting_period,metric,expected_value,reported_value,unit,status,error_type,severity,message,difference
+FRCC,Fall 2025,Retention Rate,77.11,82.11,Percent,FAIL,Value Mismatch,High,Reported value differs from SQL by 5.00.,5.0
+FRCC,Fall 2026,Enrollment Headcount,4012.0,4037.0,Count,FAIL,Value Mismatch,High,Reported value differs from SQL by 25.00.,25.0
+FRCC,Fall 2026,Unrecognized Student Count,,125.0,Count,FAIL,Unexpected Metric,Medium,Metric not found in expected results.,
+LCC,2025-26,Credentials Awarded,120.0,,Count,FAIL,Missing Metric,High,Required metric is absent.,
+LCC,Fall 2026,Enrollment Headcount,,666.0,Count,FAIL,Duplicate Record,High,Metric appears 2 times.,
+OC,Fall 2025,Course Success Rate,81.38,105.0,Percent,FAIL,Invalid Percentage,High,Percentage cannot exceed 100.,23.62
+OC,Fall 2026,Graduation Rate,,0.0,Percent,FAIL,Premature Reporting,High,A value was reported for an unavailable metric.,
+OC,Fall 2026,Part-Time Enrollment,301.0,-15.0,Count,FAIL,Negative Value,High,Metric cannot be negative.,-316.0

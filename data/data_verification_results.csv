@@ -1,0 +1,41 @@
+check,status
+students.csv exists,PASS
+enrollment.csv exists,PASS
+course_grades.csv exists,PASS
+credentials.csv exists,PASS
+cohorts.csv exists,PASS
+reporting_clean.csv exists,PASS
+reporting_output.csv exists,PASS
+Unique student IDs,PASS
+Unique student-college-term enrollments,PASS
+Unique course registration IDs,PASS
+Unique credential IDs,PASS
+Unique cohort records,PASS
+Enrollment: valid student IDs,PASS
+Course grades: valid student IDs,PASS
+Credentials: valid student IDs,PASS
+Cohorts: valid student IDs,PASS
+Enrollment: correct college affiliation,PASS
+Course grades: correct college affiliation,PASS
+Credentials: correct college affiliation,PASS
+Cohorts: correct college affiliation,PASS
+Students: no missing values,PASS
+Enrollment: no missing values,PASS
+Course grades: no missing values,PASS
+Credentials: no missing values,PASS
+Eligible retention outcomes are available,PASS
+Ineligible retention outcomes remain null,PASS
+Eligible graduation outcomes are available,PASS
+Ineligible graduation outcomes remain null,PASS
+Correct full-time and part-time classifications,PASS
+Positive enrollment credit hours,PASS
+Every enrollment has matching course records,PASS
+Credit hours match for every student and term,PASS
+Valid course grades,PASS
+Correct course success flags,PASS
+Clean report has unique metric records,PASS
+Test report contains intentional duplicates,PASS
+Test report contains intentional negative values,PASS
+Test report contains invalid percentages,PASS
+Test report contains a missing metric,PASS
+Test report contains an unexpected metric,PASS

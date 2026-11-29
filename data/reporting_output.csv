@@ -1,0 +1,230 @@
+college,reporting_period,metric,reported_value,unit
+FRCC,Fall 2023,Enrollment Headcount,722.0,Count
+FRCC,Fall 2023,Full-Time Enrollment,325.0,Count
+FRCC,Fall 2023,Part-Time Enrollment,397.0,Count
+FRCC,Fall 2023,Credit Hours,7614.0,Credits
+FRCC,Fall 2023,FTE,507.6,FTE
+FRCC,Fall 2024,Enrollment Headcount,1830.0,Count
+FRCC,Fall 2024,Full-Time Enrollment,806.0,Count
+FRCC,Fall 2024,Part-Time Enrollment,1024.0,Count
+FRCC,Fall 2024,Credit Hours,19265.0,Credits
+FRCC,Fall 2024,FTE,1284.33,FTE
+FRCC,Fall 2025,Enrollment Headcount,2888.0,Count
+FRCC,Fall 2025,Full-Time Enrollment,1256.0,Count
+FRCC,Fall 2025,Part-Time Enrollment,1632.0,Count
+FRCC,Fall 2025,Credit Hours,30407.0,Credits
+FRCC,Fall 2025,FTE,2027.13,FTE
+FRCC,Fall 2026,Enrollment Headcount,4037.0,Count
+FRCC,Fall 2026,Full-Time Enrollment,1751.0,Count
+FRCC,Fall 2026,Part-Time Enrollment,2261.0,Count
+FRCC,Fall 2026,Credit Hours,42118.0,Credits
+FRCC,Fall 2026,FTE,2807.87,FTE
+FRCC,Spring 2024,Enrollment Headcount,1266.0,Count
+FRCC,Spring 2024,Full-Time Enrollment,548.0,Count
+FRCC,Spring 2024,Part-Time Enrollment,718.0,Count
+FRCC,Spring 2024,Credit Hours,13319.0,Credits
+FRCC,Spring 2024,FTE,887.93,FTE
+FRCC,Spring 2025,Enrollment Headcount,2382.0,Count
+FRCC,Spring 2025,Full-Time Enrollment,1045.0,Count
+FRCC,Spring 2025,Part-Time Enrollment,1337.0,Count
+FRCC,Spring 2025,Credit Hours,24938.0,Credits
+FRCC,Spring 2025,FTE,1662.53,FTE
+FRCC,Spring 2026,Enrollment Headcount,3549.0,Count
+FRCC,Spring 2026,Full-Time Enrollment,1588.0,Count
+FRCC,Spring 2026,Part-Time Enrollment,1961.0,Count
+FRCC,Spring 2026,Credit Hours,37586.0,Credits
+FRCC,Spring 2026,FTE,2505.73,FTE
+FRCC,Summer 2024,Enrollment Headcount,371.0,Count
+FRCC,Summer 2024,Full-Time Enrollment,0.0,Count
+FRCC,Summer 2024,Part-Time Enrollment,371.0,Count
+FRCC,Summer 2024,Credit Hours,1879.0,Credits
+FRCC,Summer 2024,FTE,125.27,FTE
+FRCC,Summer 2025,Enrollment Headcount,696.0,Count
+FRCC,Summer 2025,Full-Time Enrollment,0.0,Count
+FRCC,Summer 2025,Part-Time Enrollment,696.0,Count
+FRCC,Summer 2025,Credit Hours,3470.0,Credits
+FRCC,Summer 2025,FTE,231.33,FTE
+FRCC,Summer 2026,Enrollment Headcount,1056.0,Count
+FRCC,Summer 2026,Full-Time Enrollment,0.0,Count
+FRCC,Summer 2026,Part-Time Enrollment,1056.0,Count
+FRCC,Summer 2026,Credit Hours,5378.0,Credits
+FRCC,Summer 2026,FTE,358.53,FTE
+LCC,Fall 2023,Enrollment Headcount,113.0,Count
+LCC,Fall 2023,Full-Time Enrollment,51.0,Count
+LCC,Fall 2023,Part-Time Enrollment,62.0,Count
+LCC,Fall 2023,Credit Hours,1180.0,Credits
+LCC,Fall 2023,FTE,78.67,FTE
+LCC,Fall 2024,Enrollment Headcount,293.0,Count
+LCC,Fall 2024,Full-Time Enrollment,109.0,Count
+LCC,Fall 2024,Part-Time Enrollment,184.0,Count
+LCC,Fall 2024,Credit Hours,2978.0,Credits
+LCC,Fall 2024,FTE,198.53,FTE
+LCC,Fall 2025,Enrollment Headcount,453.0,Count
+LCC,Fall 2025,Full-Time Enrollment,203.0,Count
+LCC,Fall 2025,Part-Time Enrollment,250.0,Count
+LCC,Fall 2025,Credit Hours,4747.0,Credits
+LCC,Fall 2025,FTE,316.47,FTE
+LCC,Fall 2026,Enrollment Headcount,666.0,Count
+LCC,Fall 2026,Full-Time Enrollment,289.0,Count
+LCC,Fall 2026,Part-Time Enrollment,377.0,Count
+LCC,Fall 2026,Credit Hours,7063.0,Credits
+LCC,Fall 2026,FTE,470.87,FTE
+LCC,Spring 2024,Enrollment Headcount,214.0,Count
+LCC,Spring 2024,Full-Time Enrollment,101.0,Count
+LCC,Spring 2024,Part-Time Enrollment,113.0,Count
+LCC,Spring 2024,Credit Hours,2344.0,Credits
+LCC,Spring 2024,FTE,156.27,FTE
+LCC,Spring 2025,Enrollment Headcount,367.0,Count
+LCC,Spring 2025,Full-Time Enrollment,165.0,Count
+LCC,Spring 2025,Part-Time Enrollment,202.0,Count
+LCC,Spring 2025,Credit Hours,3939.0,Credits
+LCC,Spring 2025,FTE,262.6,FTE
+LCC,Spring 2026,Enrollment Headcount,549.0,Count
+LCC,Spring 2026,Full-Time Enrollment,249.0,Count
+LCC,Spring 2026,Part-Time Enrollment,300.0,Count
+LCC,Spring 2026,Credit Hours,5943.0,Credits
+LCC,Spring 2026,FTE,396.2,FTE
+LCC,Summer 2024,Enrollment Headcount,66.0,Count
+LCC,Summer 2024,Full-Time Enrollment,0.0,Count
+LCC,Summer 2024,Part-Time Enrollment,66.0,Count
+LCC,Summer 2024,Credit Hours,344.0,Credits
+LCC,Summer 2024,FTE,22.93,FTE
+LCC,Summer 2025,Enrollment Headcount,117.0,Count
+LCC,Summer 2025,Full-Time Enrollment,0.0,Count
+LCC,Summer 2025,Part-Time Enrollment,117.0,Count
+LCC,Summer 2025,Credit Hours,561.0,Credits
+LCC,Summer 2025,FTE,37.4,FTE
+LCC,Summer 2026,Enrollment Headcount,171.0,Count
+LCC,Summer 2026,Full-Time Enrollment,0.0,Count
+LCC,Summer 2026,Part-Time Enrollment,171.0,Count
+LCC,Summer 2026,Credit Hours,872.0,Credits
+LCC,Summer 2026,FTE,58.13,FTE
+OC,Fall 2023,Enrollment Headcount,89.0,Count
+OC,Fall 2023,Full-Time Enrollment,39.0,Count
+OC,Fall 2023,Part-Time Enrollment,50.0,Count
+OC,Fall 2023,Credit Hours,925.0,Credits
+OC,Fall 2023,FTE,61.67,FTE
+OC,Fall 2024,Enrollment Headcount,259.0,Count
+OC,Fall 2024,Full-Time Enrollment,105.0,Count
+OC,Fall 2024,Part-Time Enrollment,154.0,Count
+OC,Fall 2024,Credit Hours,2649.0,Credits
+OC,Fall 2024,FTE,176.6,FTE
+OC,Fall 2025,Enrollment Headcount,418.0,Count
+OC,Fall 2025,Full-Time Enrollment,179.0,Count
+OC,Fall 2025,Part-Time Enrollment,239.0,Count
+OC,Fall 2025,Credit Hours,4404.0,Credits
+OC,Fall 2025,FTE,293.6,FTE
+OC,Fall 2026,Enrollment Headcount,556.0,Count
+OC,Fall 2026,Full-Time Enrollment,255.0,Count
+OC,Fall 2026,Part-Time Enrollment,-15.0,Count
+OC,Fall 2026,Credit Hours,5916.0,Credits
+OC,Fall 2026,FTE,394.4,FTE
+OC,Spring 2024,Enrollment Headcount,167.0,Count
+OC,Spring 2024,Full-Time Enrollment,71.0,Count
+OC,Spring 2024,Part-Time Enrollment,96.0,Count
+OC,Spring 2024,Credit Hours,1699.0,Credits
+OC,Spring 2024,FTE,113.27,FTE
+OC,Spring 2025,Enrollment Headcount,356.0,Count
+OC,Spring 2025,Full-Time Enrollment,170.0,Count
+OC,Spring 2025,Part-Time Enrollment,186.0,Count
+OC,Spring 2025,Credit Hours,3879.0,Credits
+OC,Spring 2025,FTE,258.6,FTE
+OC,Spring 2026,Enrollment Headcount,516.0,Count
+OC,Spring 2026,Full-Time Enrollment,221.0,Count
+OC,Spring 2026,Part-Time Enrollment,295.0,Count
+OC,Spring 2026,Credit Hours,5357.0,Credits
+OC,Spring 2026,FTE,357.13,FTE
+OC,Summer 2024,Enrollment Headcount,41.0,Count
+OC,Summer 2024,Full-Time Enrollment,0.0,Count
+OC,Summer 2024,Part-Time Enrollment,41.0,Count
+OC,Summer 2024,Credit Hours,205.0,Credits
+OC,Summer 2024,FTE,13.67,FTE
+OC,Summer 2025,Enrollment Headcount,111.0,Count
+OC,Summer 2025,Full-Time Enrollment,0.0,Count
+OC,Summer 2025,Part-Time Enrollment,111.0,Count
+OC,Summer 2025,Credit Hours,541.0,Credits
+OC,Summer 2025,FTE,36.07,FTE
+OC,Summer 2026,Enrollment Headcount,148.0,Count
+OC,Summer 2026,Full-Time Enrollment,0.0,Count
+OC,Summer 2026,Part-Time Enrollment,148.0,Count
+OC,Summer 2026,Credit Hours,685.0,Credits
+OC,Summer 2026,FTE,45.67,FTE
+FRCC,2023-24,Credentials Awarded,164.0,Count
+FRCC,2023-24,Unique Graduates,164.0,Count
+FRCC,2024-25,Credentials Awarded,420.0,Count
+FRCC,2024-25,Unique Graduates,420.0,Count
+FRCC,2025-26,Credentials Awarded,724.0,Count
+FRCC,2025-26,Unique Graduates,709.0,Count
+FRCC,2026-27,Credentials Awarded,515.0,Count
+FRCC,2026-27,Unique Graduates,507.0,Count
+LCC,2023-24,Credentials Awarded,33.0,Count
+LCC,2023-24,Unique Graduates,33.0,Count
+LCC,2024-25,Credentials Awarded,75.0,Count
+LCC,2024-25,Unique Graduates,75.0,Count
+LCC,2025-26,Unique Graduates,117.0,Count
+LCC,2026-27,Credentials Awarded,97.0,Count
+LCC,2026-27,Unique Graduates,95.0,Count
+OC,2023-24,Credentials Awarded,23.0,Count
+OC,2023-24,Unique Graduates,23.0,Count
+OC,2024-25,Credentials Awarded,44.0,Count
+OC,2024-25,Unique Graduates,44.0,Count
+OC,2025-26,Credentials Awarded,104.0,Count
+OC,2025-26,Unique Graduates,101.0,Count
+OC,2026-27,Credentials Awarded,63.0,Count
+OC,2026-27,Unique Graduates,62.0,Count
+FRCC,Fall 2023,Course Success Rate,80.22,Percent
+FRCC,Fall 2024,Course Success Rate,79.67,Percent
+FRCC,Fall 2025,Course Success Rate,80.38,Percent
+FRCC,Fall 2026,Course Success Rate,80.18,Percent
+FRCC,Spring 2024,Course Success Rate,80.94,Percent
+FRCC,Spring 2025,Course Success Rate,80.19,Percent
+FRCC,Spring 2026,Course Success Rate,80.27,Percent
+FRCC,Summer 2024,Course Success Rate,81.22,Percent
+FRCC,Summer 2025,Course Success Rate,82.54,Percent
+FRCC,Summer 2026,Course Success Rate,80.54,Percent
+LCC,Fall 2023,Course Success Rate,81.44,Percent
+LCC,Fall 2024,Course Success Rate,77.21,Percent
+LCC,Fall 2025,Course Success Rate,79.28,Percent
+LCC,Fall 2026,Course Success Rate,81.17,Percent
+LCC,Spring 2024,Course Success Rate,82.92,Percent
+LCC,Spring 2025,Course Success Rate,79.49,Percent
+LCC,Spring 2026,Course Success Rate,80.79,Percent
+LCC,Summer 2024,Course Success Rate,85.61,Percent
+LCC,Summer 2025,Course Success Rate,81.5,Percent
+LCC,Summer 2026,Course Success Rate,78.39,Percent
+OC,Fall 2023,Course Success Rate,78.24,Percent
+OC,Fall 2024,Course Success Rate,80.25,Percent
+OC,Fall 2025,Course Success Rate,105.0,Percent
+OC,Fall 2026,Course Success Rate,81.62,Percent
+OC,Spring 2024,Course Success Rate,81.69,Percent
+OC,Spring 2025,Course Success Rate,79.6,Percent
+OC,Spring 2026,Course Success Rate,80.93,Percent
+OC,Summer 2024,Course Success Rate,79.01,Percent
+OC,Summer 2025,Course Success Rate,76.58,Percent
+OC,Summer 2026,Course Success Rate,82.01,Percent
+FRCC,Fall 2023,Retention Rate,76.73,Percent
+FRCC,Fall 2023,Graduation Rate,7.89,Percent
+FRCC,Fall 2024,Retention Rate,77.46,Percent
+FRCC,Fall 2024,Graduation Rate,,Percent
+FRCC,Fall 2025,Retention Rate,82.11,Percent
+FRCC,Fall 2025,Graduation Rate,,Percent
+FRCC,Fall 2026,Retention Rate,,Percent
+FRCC,Fall 2026,Graduation Rate,,Percent
+LCC,Fall 2023,Retention Rate,82.3,Percent
+LCC,Fall 2023,Graduation Rate,8.85,Percent
+LCC,Fall 2024,Retention Rate,72.64,Percent
+LCC,Fall 2024,Graduation Rate,,Percent
+LCC,Fall 2025,Retention Rate,83.33,Percent
+LCC,Fall 2025,Graduation Rate,,Percent
+LCC,Fall 2026,Retention Rate,,Percent
+LCC,Fall 2026,Graduation Rate,,Percent
+OC,Fall 2023,Retention Rate,77.53,Percent
+OC,Fall 2023,Graduation Rate,6.74,Percent
+OC,Fall 2024,Retention Rate,79.65,Percent
+OC,Fall 2024,Graduation Rate,,Percent
+OC,Fall 2025,Retention Rate,66.67,Percent
+OC,Fall 2025,Graduation Rate,,Percent
+OC,Fall 2026,Retention Rate,,Percent
+OC,Fall 2026,Graduation Rate,0.0,Percent
+LCC,Fall 2026,Enrollment Headcount,666.0,Count
+FRCC,Fall 2026,Unrecognized Student Count,125.0,Count
